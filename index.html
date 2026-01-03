@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kapadoccia | Mystical Cave Dining</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              stone: {
+                sand: '#F5F1E8',
+                ash: '#BEC1C6',
+              },
+              earth: {
+                warm: '#6B4E31',
+                leather: '#8B7355',
+              },
+              accent: {
+                wine: '#7B263A',
+                gold: '#D4A574',
+              },
+            },
+            fontFamily: {
+              header: ['Playfair Display', 'serif'],
+              body: ['Montserrat', 'sans-serif'],
+              accent: ['Cinzel Decorative', 'cursive'],
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        transition: background-color 0.5s ease, color 0.5s ease;
+        overflow-x: hidden;
+        cursor: crosshair;
+      }
+      .dark body {
+        background-color: #0d0d0d;
+        color: #F5F1E8;
+      }
+      .light body {
+        background-color: #F5F1E8;
+        color: #0d0d0d;
+      }
+      .cave-texture {
+        background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+        background-blend-mode: overlay;
+      }
+      .glow-warm {
+        box-shadow: 0 0 40px rgba(212, 165, 116, 0.15);
+      }
+      .glow-moody {
+        box-shadow: 0 0 50px rgba(123, 38, 58, 0.2);
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #6B4E31;
+        border-radius: 10px;
+      }
+      .light ::-webkit-scrollbar-thumb {
+        background: #D4A574;
+        border-radius: 10px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "gsap/": "https://esm.sh/gsap@^3.14.2/",
+    "gsap": "https://esm.sh/gsap@^3.14.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="dark">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
